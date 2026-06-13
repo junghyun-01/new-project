@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* 헤더 */
+header {
+  height: 60px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: red;
+}
+
+.search-box input {
+  width: 350px;
+  padding: 8px;
+}
+
+.search-box button {
+  padding: 8px 15px;
+}
+
+.profile {
+  font-size: 24px;
+}
+
+/* 전체 레이아웃 */
+.container {
+  display: flex;
+}
+
+/* 사이드바 */
+aside {
+  width: 200px;
+  background-color: white;
+  height: calc(100vh - 60px);
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside li {
+  padding: 12px 0;
+  cursor: pointer;
+}
+
+/* 메인 */
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.category {
+  margin-bottom: 20px;
+}
+
+.category button {
+  padding: 8px 15px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+/* 영상 카드 */
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.video-card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+.video-card h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.video-card p {
+  margin: 0;
+  color: gray;
+  font-size: 14px;
+}
+.dark-mode {
+    background-color: #181818;
+    color: white;
+}
+
+.dark-mode header,
+.dark-mode aside,
+.dark-mode .video-card {
+    background-color: #202020;
+    color: white;
+}
+
+.dark-mode p {
+    color: #aaaaaa;
+}
+
+.dark-mode .category button {
+    background-color: #333;
+    color: white;
+}
+
+.dark-mode .search-box input {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.dark-btn {
+    border: none;
+    background: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.profile {
+    font-size: 24px;
+}
